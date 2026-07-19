@@ -46,13 +46,13 @@ A simple AI-powered FAQ Chatbot built using **Python**, **Streamlit**, and **Nat
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/alinabagwan/Frequently-asked-question-Chatbot-FAQ-s-.git
+git clone https://github.com/alinabagwan/FAQ-chatbot.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd Frequently-asked-question-Chatbot-FAQ-s-
+cd FAQ-chatbot
 ```
 
 ### 3. Install the required packages
