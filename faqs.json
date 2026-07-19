@@ -1,0 +1,74 @@
+[
+  {
+    "category": "General",
+    "question": "What is AeroStream Pro and what is included in the box?",
+    "answer": "AeroStream Pro is our flagship pair of active noise-canceling wireless earbuds featuring hi-res audio, dynamic head tracking, and up to 40 hours of combined battery life. Inside the box, you will find: 1 pair of AeroStream Pro earbuds, a wireless charging case, a USB-C charging cable, three sizes of liquid silicone ear tips (S, M, L), and a quick-start user guide.",
+    "tags": ["contents", "box", "package", "features", "what is"]
+  },
+  {
+    "category": "General",
+    "question": "Where can I buy AeroStream Pro and how much do they cost?",
+    "answer": "You can purchase AeroStream Pro directly from our official online store at aerostream.com or from authorized retailers worldwide. The standard retail price is $149.99 USD. We occasionally offer seasonal discounts and student promotions on our website.",
+    "tags": ["buy", "price", "cost", "store", "purchase", "value", "shop", "how much", "price tag"]
+  },
+  {
+    "category": "General",
+    "question": "Are the AeroStream Pro earbuds water-resistant?",
+    "answer": "Yes, AeroStream Pro earbuds feature an IPX7 water and sweat resistance rating. This means they are protected against heavy rain, sweat, and brief accidental immersion in water (up to 1 meter for 30 minutes). However, the charging case is not waterproof, so please ensure the earbuds are completely dry before putting them back in the case.",
+    "tags": ["water", "sweat", "waterproof", "rain", "ipx7", "gym", "workout", "shower", "swim", "pool", "bath", "showering", "swimming"]
+  },
+  {
+    "category": "Battery & Charging",
+    "question": "How long does the battery last on a single charge?",
+    "answer": "The earbuds provide up to 8 hours of continuous audio playback with Active Noise Cancellation (ANC) turned off, or up to 6 hours with ANC enabled. The charging case provides an additional 32 hours of charge, bringing the total playback time to 40 hours. A quick 10-minute charge in the case yields up to 2 hours of playback.",
+    "tags": ["battery", "charge", "playback", "duration", "hours", "charging", "case"]
+  },
+  {
+    "category": "Battery & Charging",
+    "question": "Does the charging case support wireless charging?",
+    "answer": "Yes! The AeroStream Pro charging case supports standard Qi-certified wireless charging pads. Simply place the case with the LED indicator facing up on your wireless charger. Alternatively, you can charge it using the included USB-C cable.",
+    "tags": ["wireless", "qi", "charging", "case", "type-c", "usb-c"]
+  },
+  {
+    "category": "Connectivity",
+    "question": "How do I pair my AeroStream Pro earbuds to my device?",
+    "answer": "To pair your earbuds:\n1. Open the charging case lid with the earbuds remaining inside.\n2. Press and hold the pairing button on the back of the case for 3 seconds until the front LED indicator starts pulsing white.\n3. Go to the Bluetooth settings on your phone, tablet, or computer and select 'AeroStream Pro' from the list of available devices.\n4. Accept the pairing prompt, and you're good to go!",
+    "tags": ["pairing", "bluetooth", "connect", "setup", "pair", "device"]
+  },
+  {
+    "category": "Connectivity",
+    "question": "Can I connect AeroStream Pro to multiple devices simultaneously?",
+    "answer": "Yes, AeroStream Pro supports Bluetooth multipoint connectivity. This allows you to connect to two devices simultaneously (e.g., your smartphone and your laptop). The audio will seamlessly switch to whichever device is active or receives an incoming phone call.",
+    "tags": ["multipoint", "multiple", "two devices", "switch", "laptop", "phone"]
+  },
+  {
+    "category": "Troubleshooting",
+    "question": "Only one earbud is working. How do I fix this?",
+    "answer": "If audio is only playing out of one earbud, please try the following steps:\n1. Place both earbuds back in the charging case and close the lid for 10 seconds, then try again.\n2. Ensure the non-working earbud's charging contacts are clean and that it is fully charged.\n3. If it persists, perform a factory reset: Place both earbuds in the case, leave the lid open, and hold the pairing button for 10 seconds until the LED flashes red 3 times, then pair them again.",
+    "tags": ["one earbud", "single", "not working", "sound", "reset", "trouble", "no sound"]
+  },
+  {
+    "category": "Troubleshooting",
+    "question": "How do I factory reset my AeroStream Pro earbuds?",
+    "answer": "To reset your earbuds:\n1. Place both earbuds in the charging case and keep the lid open.\n2. Press and hold the button on the back of the charging case for approximately 10 seconds.\n3. The LED indicator light will flash red 3 times to confirm the reset is complete.\n4. Forget 'AeroStream Pro' from your device's Bluetooth settings and run the pairing process again.",
+    "tags": ["reset", "factory reset", "forget", "clear pairing", "clean slate"]
+  },
+  {
+    "category": "Features & Controls",
+    "question": "What are the touch controls for music playback and calls?",
+    "answer": "AeroStream Pro features capacitive touch controls on both earbuds:\n- **Single Tap (Either Earbud):** Play / Pause music, or Answer / End a call.\n- **Double Tap (Right):** Next track.\n- **Double Tap (Left):** Previous track.\n- **Long Press (Either Earbud):** Cycle through ANC modes (Active Noise Cancellation, Transparency Mode, and Off).\n- **Triple Tap (Either Earbud):** Activate your device's default voice assistant (Google Assistant, Siri, or Bixby).",
+    "tags": ["touch", "controls", "tap", "play", "pause", "next", "previous", "assistant", "voice", "anc"]
+  },
+  {
+    "category": "Warranty & Returns",
+    "question": "What is the warranty policy for AeroStream Pro?",
+    "answer": "Every purchase of AeroStream Pro comes with a 1-year limited manufacturer warranty from the date of purchase. This warranty covers manufacturing defects in materials and workmanship. It does not cover accidental damage, loss, or wear and tear from normal use. Please contact our support team with your receipt to file a claim.",
+    "tags": ["warranty", "repair", "guarantee", "defect", "broken", "policy"]
+  },
+  {
+    "category": "Warranty & Returns",
+    "question": "What is the return and refund window?",
+    "answer": "We offer a 30-day money-back guarantee. If you are not completely satisfied with your AeroStream Pro earbuds, you can return them in their original packaging and condition within 30 days of purchase for a full refund. Shipping costs are non-refundable unless the return is due to a product defect.",
+    "tags": ["return", "refund", "money-back", "satisfaction", "exchange", "refunds"]
+  }
+]
